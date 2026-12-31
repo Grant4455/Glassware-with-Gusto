@@ -5,7 +5,7 @@
 		"op": "add",
 		"path": "/behaviorsByType",
 		"value": {
-			"*-plain-green": [
+			"@.*-plain-(red|green|blue|yellow|brown|pink|violet)$": [
 				{
 					"name": "glassmaking:glassblend"
 				}
@@ -24,15 +24,15 @@
 		"file": "bricklayers:itemtypes/resource/glassbatch.json",
 		"op": "copy",
 		"frompath": "/gwtgTemp",
-		"path": "/attributesByType/*-plain-green"
+		"path": "/attributesByType/@.*-plain-(red|green|blue|yellow|brown|pink|violet)$"
 	},
 	{
 		"side": "Server",
 		"file": "bricklayers:itemtypes/resource/glassbatch.json",
 		"op": "add",
-		"path": "/attributesByType/*-plain-green/glassmaking:glassblend",
+		"path": "/attributesByType/@.*-plain-(red|green|blue|yellow|brown|pink|violet)$/glassmaking:glassblend",
 		"value": {
-			"code": "game:green",
+			"code": "game:{color}",
 			"amount": 250
 		}
 	},
