@@ -1,0 +1,46 @@
+﻿[
+	{
+		"side": "Server",
+		"file": "bricklayers:itemtypes/resource/glassbatch.json",
+		"op": "add",
+		"path": "/behaviorsByType",
+		"value": {
+			"*-plain-green": [
+				{
+					"name": "glassmaking:glassblend"
+				}
+			]
+		}
+	},
+	{
+		"side": "Server",
+		"file": "bricklayers:itemtypes/resource/glassbatch.json",
+		"op": "move",
+		"frompath": "/attributesByType/*-plain-*",
+		"path": "/gwtgTemp"
+	},
+	{
+		"side": "Server",
+		"file": "bricklayers:itemtypes/resource/glassbatch.json",
+		"op": "copy",
+		"frompath": "/gwtgTemp",
+		"path": "/attributesByType/*-plain-green"
+	},
+	{
+		"side": "Server",
+		"file": "bricklayers:itemtypes/resource/glassbatch.json",
+		"op": "add",
+		"path": "/attributesByType/*-plain-green/glassmaking:glassblend",
+		"value": {
+			"code": "game:green",
+			"amount": 250
+		}
+	},
+	{
+		"side": "Server",
+		"file": "bricklayers:itemtypes/resource/glassbatch.json",
+		"op": "move",
+		"frompath": "/gwtgTemp",
+		"path": "/attributesByType/*-plain-*"
+	}
+]
