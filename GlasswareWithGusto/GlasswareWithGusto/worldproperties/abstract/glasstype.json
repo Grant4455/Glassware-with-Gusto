@@ -1,0 +1,9 @@
+﻿{
+	"code": "glasstype",
+	"variants": [
+		{
+			"code": "bricklayers:normal/black_normal",
+			"meltingPoint": 1420
+		}
+	]
+}
