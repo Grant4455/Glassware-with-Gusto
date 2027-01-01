@@ -39,68 +39,7 @@
 		"value": {
 			"code": "game:{color}",
 			"amount": 250
-		}
-	},
-	{
-		"side": "Server",
-		"file": "bricklayers:itemtypes/resource/glassbatch.json",
-		"op": "add",
-		"path": "/attributesByType/*-milky-smoky/glassmaking:glassblend",
-		"value": {
-			"code": "game:vintage",
-			"amount": 500
-		}
-	},
-	{
-		"side": "Server",
-		"file": "bricklayers:itemtypes/resource/glassbatch.json",
-		"op": "add",
-		"path": "/attributesByType/@.*-plain-(red|green|blue|yellow|brown|pink|violet)$/glassmaking:glassblend",
-		"value": {
-			"code": "game:{color}",
-			"amount": 250
-		}
-	},
-	{
-		"side": "Server",
-		"file": "bricklayers:itemtypes/resource/glassbatch.json",
-		"op": "add",
-		"path": "/attributesByType/*-quartz-smoky/glassmaking:glassblend",
-		"value": {
-			"code": "game:quartz",
-			"amount": 500
-		}
-	},
-	{
-		"side": "Server",
-		"file": "bricklayers:itemtypes/resource/glassbatch.json",
-		"op": "add",
-		"path": "/attributesByType/@.*-plain-(red|green|blue|yellow|brown|pink|violet)$/glassmaking:glassblend",
-		"value": {
-			"code": "game:{color}",
-			"amount": 250
-		}
-	},
-	{
-		"side": "Server",
-		"file": "bricklayers:itemtypes/resource/glassbatch.json",
-		"op": "add",
-		"path": "/attributesByType/*-milky-smoky/glassmaking:glassblend",
-		"value": {
-			"code": "game:vintage",
-			"amount": 500
-		}
-	},
-	{
-		"side": "Server",
-		"file": "bricklayers:itemtypes/resource/glassbatch.json",
-		"op": "add",
-		"path": "/attributesByType/@.*-plain-(red|green|blue|yellow|brown|pink|violet)$/glassmaking:glassblend",
-		"value": {
-			"code": "game:{color}",
-			"amount": 250
-		}
-	},
+		},
 	{
 		"side": "Server",
 		"file": "bricklayers:itemtypes/resource/glassbatch.json",
@@ -137,5 +76,5 @@
 		"op": "move",
 		"frompath": "/gwtgTemp",
 		"path": "/attributesByType/*-plain-*"
-	}
+	},
 ]
