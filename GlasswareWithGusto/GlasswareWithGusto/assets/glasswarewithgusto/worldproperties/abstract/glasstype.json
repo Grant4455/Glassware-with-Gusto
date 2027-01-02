@@ -44,6 +44,46 @@
 		{
 			"code": "bricklayers:dark/yellow",
 			"meltingPoint": 1420
+		},
+		{
+			"code": "bricklayers:opaque/black",
+			"meltingPoint": 1420
+		},
+		{
+			"code": "bricklayers:opaque/blue",
+			"meltingPoint": 1420
+		},
+		{
+			"code": "bricklayers:opaque/brown",
+			"meltingPoint": 1420
+		},
+		{
+			"code": "bricklayers:opaque/green",
+			"meltingPoint": 1420
+		},
+		{
+			"code": "bricklayers:opaque/orange",
+			"meltingPoint": 1420
+		},
+		{
+			"code": "bricklayers:opaque/pink",
+			"meltingPoint": 1420
+		},
+		{
+			"code": "bricklayers:opaque/red",
+			"meltingPoint": 1420
+		},
+		{
+			"code": "bricklayers:opaque/violet",
+			"meltingPoint": 1420
+		},
+		{
+			"code": "bricklayers:opaque/white",
+			"meltingPoint": 1420
+		},
+		{
+			"code": "bricklayers:opaque/yellow",
+			"meltingPoint": 1420
 		}
 	]
 }

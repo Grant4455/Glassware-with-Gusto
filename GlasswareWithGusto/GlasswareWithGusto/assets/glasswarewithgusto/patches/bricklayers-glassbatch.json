@@ -5,7 +5,7 @@
 		"op": "add",
 		"path": "/behaviorsByType",
 		"value": {
-			"@.*-(plain|dark)-(red|green|blue|yellow|brown|pink|violet|black|orange)$": [
+			"@.*-(plain|dark|opaque)-(red|green|blue|yellow|brown|pink|violet|black|orange|white)$": [
 				{
 					"name": "glassmaking:glassblend"
 				}
@@ -96,6 +96,26 @@
 		"path": "/attributesByType/*-dark-*/glassmaking:glassblend",
 		"value": {
 			"code": "bricklayers:dark/{color}",
+			"amount": 250
+		}
+	},
+	{
+		"side": "Server",
+		"file": "bricklayers:itemtypes/resource/glassbatch.json",
+		"op": "add",
+		"path": "/attributesByType/*-opaque-*/glassmaking:glassblend",
+		"value": {
+			"code": "bricklayers:opaque/{color}",
+			"amount": 250
+		}
+	},
+	{
+		"side": "Server",
+		"file": "bricklayers:itemtypes/resource/glassbatch.json",
+		"op": "add",
+		"path": "/attributesByType/*-opaque-white/glassmaking:glassblend",
+		"value": {
+			"code": "bricklayers:opaque/white",
 			"amount": 250
 		}
 	},
