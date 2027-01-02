@@ -91,6 +91,38 @@ public class GlasswareWithGustoModSystem : ModSystem
                 api.Logger.Notification(
                     "Gusto: PNG encoded. Bytes: " + png.Size
                 );
+                var generatedPath = new AssetLocation(
+    "bricklayers:textures/block/glass/milky/green.png"
+);
+
+                var generatedOrigin = new GeneratedTextureOrigin(
+                    generatedPath,
+                    png.ToArray()
+                );
+
+                var generatedAsset = generatedOrigin.Texture;
+
+                if (!api.Assets.Exists(generatedPath))
+                {
+                    api.Assets.Add(generatedPath, generatedAsset);
+                }
+
+                var registeredAsset = api.Assets.TryGet(generatedPath);
+
+                api.Logger.Notification(
+                    "Gusto: Generated asset exists: " + (registeredAsset != null)
+                );
+
+                if (registeredAsset != null)
+                {
+                    using var decodedBitmap = registeredAsset.ToBitmap(api);
+
+                    api.Logger.Notification(
+                        "Gusto: Registered texture dimensions: "
+                        + decodedBitmap.Width + " x " + decodedBitmap.Height
+                    );
+                }
+
             }
         }
 

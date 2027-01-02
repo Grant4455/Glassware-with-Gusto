@@ -14,6 +14,11 @@
 				{
 					"name": "glassmaking:glassblend"
 				}
+			],
+			"*-milky-green": [
+				{
+					"name": "glassmaking:glassblend"
+				}
 			]
 		}
 	},
@@ -118,6 +123,37 @@
 			"code": "bricklayers:opaque/white",
 			"amount": 250
 		}
+	},
+	{
+		"side": "Server",
+		"file": "bricklayers:itemtypes/resource/glassbatch.json",
+		"op": "move",
+		"frompath": "/attributesByType/*-milky-*",
+		"path": "/gwtgMilkyTemp"
+	},
+	{
+		"side": "Server",
+		"file": "bricklayers:itemtypes/resource/glassbatch.json",
+		"op": "copy",
+		"frompath": "/gwtgMilkyTemp",
+		"path": "/attributesByType/*-milky-green"
+	},
+	{
+		"side": "Server",
+		"file": "bricklayers:itemtypes/resource/glassbatch.json",
+		"op": "add",
+		"path": "/attributesByType/*-milky-green/glassmaking:glassblend",
+		"value": {
+			"code": "bricklayers:milky/green",
+			"amount": 250
+		}
+	},
+	{
+		"side": "Server",
+		"file": "bricklayers:itemtypes/resource/glassbatch.json",
+		"op": "move",
+		"frompath": "/gwtgMilkyTemp",
+		"path": "/attributesByType/*-milky-*"
 	},
 	{
 		"side": "Server",

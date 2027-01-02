@@ -84,6 +84,10 @@
 		{
 			"code": "bricklayers:opaque/yellow",
 			"meltingPoint": 1420
+		},
+		{
+			"code": "bricklayers:milky/green",
+			"meltingPoint": 1420
 		}
 	]
 }
