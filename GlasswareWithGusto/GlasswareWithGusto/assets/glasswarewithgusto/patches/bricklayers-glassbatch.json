@@ -5,7 +5,7 @@
 		"op": "add",
 		"path": "/behaviorsByType",
 		"value": {
-			"@.*-plain-(red|green|blue|yellow|brown|pink|violet|black|orange)$": [
+			"@.*-(plain|dark)-(red|green|blue|yellow|brown|pink|violet|black|orange)$": [
 				{
 					"name": "glassmaking:glassblend"
 				}
@@ -39,39 +39,39 @@
 		"value": {
 			"code": "game:{color}",
 			"amount": 250
-		  }
-		},
+		}
+	},
 
-		{
-			"side": "Server",
-			"file": "bricklayers:itemtypes/resource/glassbatch.json",
-			"op": "add",
-			"path": "/attributesByType/*-milky-smoky/glassmaking:glassblend",
-			"value": {
-				"code": "game:vintage",
-				"amount": 500
-			}
-		},
-		{
-			"side": "Server",
-			"file": "bricklayers:itemtypes/resource/glassbatch.json",
-			"op": "add",
-			"path": "/attributesByType/*-quartz-smoky/glassmaking:glassblend",
-			"value": {
-				"code": "game:quartz",
-				"amount": 500
-			}
-		},
-		{
-			"side": "Server",
-			"file": "bricklayers:itemtypes/resource/glassbatch.json",
-			"op": "add",
-			"path": "/attributesByType/*-smoky-smoky/glassmaking:glassblend",
-			"value": {
-				"code": "game:smoky",
-				"amount": 500
-			}
-		},
+	{
+		"side": "Server",
+		"file": "bricklayers:itemtypes/resource/glassbatch.json",
+		"op": "add",
+		"path": "/attributesByType/*-milky-smoky/glassmaking:glassblend",
+		"value": {
+			"code": "game:vintage",
+			"amount": 500
+		}
+	},
+	{
+		"side": "Server",
+		"file": "bricklayers:itemtypes/resource/glassbatch.json",
+		"op": "add",
+		"path": "/attributesByType/*-quartz-smoky/glassmaking:glassblend",
+		"value": {
+			"code": "game:quartz",
+			"amount": 500
+		}
+	},
+	{
+		"side": "Server",
+		"file": "bricklayers:itemtypes/resource/glassbatch.json",
+		"op": "add",
+		"path": "/attributesByType/*-smoky-smoky/glassmaking:glassblend",
+		"value": {
+			"code": "game:smoky",
+			"amount": 500
+		}
+	},
 	{
 		"side": "Server",
 		"file": "bricklayers:itemtypes/resource/glassbatch.json",
@@ -89,11 +89,21 @@
 			"amount": 250
 		}
 	},
-		{
-			"side": "Server",
-			"file": "bricklayers:itemtypes/resource/glassbatch.json",
-			"op": "move",
-			"frompath": "/gwtgTemp",
-			"path": "/attributesByType/*-plain-*"
+	{
+		"side": "Server",
+		"file": "bricklayers:itemtypes/resource/glassbatch.json",
+		"op": "add",
+		"path": "/attributesByType/*-dark-*/glassmaking:glassblend",
+		"value": {
+			"code": "bricklayers:dark/{color}",
+			"amount": 250
 		}
+	},
+	{
+		"side": "Server",
+		"file": "bricklayers:itemtypes/resource/glassbatch.json",
+		"op": "move",
+		"frompath": "/gwtgTemp",
+		"path": "/attributesByType/*-plain-*"
+	}
 ]

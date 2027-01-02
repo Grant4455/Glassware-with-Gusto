@@ -8,6 +8,42 @@
 		{
 			"code": "bricklayers:normal/orange_normal",
 			"meltingPoint": 1420
+		},
+		{
+			"code": "bricklayers:dark/black",
+			"meltingPoint": 1420
+		},
+		{
+			"code": "bricklayers:dark/blue",
+			"meltingPoint": 1420
+		},
+		{
+			"code": "bricklayers:dark/brown",
+			"meltingPoint": 1420
+		},
+		{
+			"code": "bricklayers:dark/green",
+			"meltingPoint": 1420
+		},
+		{
+			"code": "bricklayers:dark/orange",
+			"meltingPoint": 1420
+		},
+		{
+			"code": "bricklayers:dark/pink",
+			"meltingPoint": 1420
+		},
+		{
+			"code": "bricklayers:dark/red",
+			"meltingPoint": 1420
+		},
+		{
+			"code": "bricklayers:dark/violet",
+			"meltingPoint": 1420
+		},
+		{
+			"code": "bricklayers:dark/yellow",
+			"meltingPoint": 1420
 		}
 	]
 }

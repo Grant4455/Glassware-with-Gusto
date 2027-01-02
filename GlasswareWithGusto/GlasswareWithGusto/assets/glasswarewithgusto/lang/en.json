@@ -1,4 +1,13 @@
 ﻿{
 	"bricklayers:glassblend-normal/black_normal": "Black",
-	"bricklayers:glassblend-normal/orange_normal": "Orange"
+	"bricklayers:glassblend-normal/orange_normal": "Orange",
+	"bricklayers:glassblend-dark/black": "Dark Black",
+	"bricklayers:glassblend-dark/blue": "Dark Blue",
+	"bricklayers:glassblend-dark/brown": "Dark Brown",
+	"bricklayers:glassblend-dark/green": "Dark Green",
+	"bricklayers:glassblend-dark/orange": "Dark Orange",
+	"bricklayers:glassblend-dark/pink": "Dark Pink",
+	"bricklayers:glassblend-dark/red": "Dark Red",
+	"bricklayers:glassblend-dark/violet": "Dark Violet",
+	"bricklayers:glassblend-dark/yellow": "Dark Yellow"
 }
