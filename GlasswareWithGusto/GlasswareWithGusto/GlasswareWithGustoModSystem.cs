@@ -1,5 +1,7 @@
 ﻿using Vintagestory.API.Common;
 using Vintagestory.API.Client;
+using Vintagestory.Common;
+using SkiaSharp;
 namespace GlasswareWithGusto;
 
 public class GlasswareWithGustoModSystem : ModSystem
@@ -56,6 +58,45 @@ public class GlasswareWithGustoModSystem : ModSystem
 
         api.Logger.Notification("Gusto: Composite bitmap loaded. Dimensions: "
             + bitmap.Width + " x " + bitmap.Height);
+
+        var originalAsset = api.Assets.TryGet(
+    new AssetLocation(
+        "bricklayers:textures/block/glass/normal/green.png"
+    )
+);
+
+        if (originalAsset != null)
+        {
+            using var image = new SKBitmap(
+                new SKImageInfo(
+                    bitmap.Width,
+                    bitmap.Height,
+                    SKColorType.Bgra8888,
+                    SKAlphaType.Unpremul
+                )
+            );
+
+            for (int y = 0; y < bitmap.Height; y++)
+            {
+                for (int x = 0; x < bitmap.Width; x++)
+                {
+                    image.SetPixel(x, y, bitmap.GetPixel(x, y));
+                }
+            }
+
+            using var png = image.Encode(SKEncodedImageFormat.Png, 100);
+
+            if (png != null)
+            {
+                api.Logger.Notification(
+                    "Gusto: PNG encoded. Bytes: " + png.Size
+                );
+            }
+        }
+
+        api.Logger.Notification(
+            "Gusto: Bitmap class is " + bitmap.GetType()
+        );
 
         if (bitmap is System.IDisposable disposable)
         {
